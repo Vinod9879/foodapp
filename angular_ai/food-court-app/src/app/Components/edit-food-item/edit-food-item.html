@@ -1,0 +1,38 @@
+<div class="container mt-5">
+  <div class="row justify-content-center">
+    <div class="col-md-8">
+      <div class="card shadow-sm">
+        <div class="card-header text-center bg-warning text-dark">
+          <h4>Edit Food Item</h4>
+        </div>
+        <div class="card-body" *ngIf="foodItem">
+          <form (ngSubmit)="onEditItemSubmit()">
+            <div class="mb-3">
+              <label for="name" class="form-label">Name</label>
+              <input type="text" class="form-control" id="name" [(ngModel)]="foodItem.name" name="name" required>
+            </div>
+            <div class="mb-3">
+              <label for="price" class="form-label">Price</label>
+              <input type="number" class="form-control" id="price" [(ngModel)]="foodItem.price" name="price" required>
+            </div>
+            <div class="mb-3">
+              <label for="description" class="form-label">Description</label>
+              <textarea class="form-control" id="description" [(ngModel)]="foodItem.description" name="description" rows="3" required></textarea>
+            </div>
+            <div class="mb-3">
+              <label for="category" class="form-label">Category</label>
+              <input type="text" class="form-control" id="category" [(ngModel)]="foodItem.category" name="category" required>
+            </div>
+            <div class="d-grid gap-2">
+              <button type="submit" class="btn btn-warning">Update Item</button>
+              <a routerLink="/menu" class="btn btn-secondary">Cancel</a>
+            </div>
+          </form>
+        </div>
+        <div *ngIf="!foodItem" class="card-body">
+          <div class="alert alert-danger">Food item not found.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

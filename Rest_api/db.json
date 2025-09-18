@@ -1,0 +1,39 @@
+{
+  "menu": [
+    {
+      "id": "1",
+      "name": "Pizza Margherita",
+      "price": 12.99,
+      "description": "Classic pizza with tomato sauce, mozzarella, and basil.",
+      "category": "Italian"
+    },
+    {
+      "id": "2",
+      "name": "Chicken Burger",
+      "price": 8.5,
+      "description": "Grilled chicken patty with lettuce and tomato.",
+      "category": "American"
+    },
+    {
+      "id": "3",
+      "name": "Sushi Combo",
+      "price": 18,
+      "description": "A mix of fresh sushi and sashimi.",
+      "category": "Japanese"
+    },
+    {
+      "id": 0,
+      "name": "classic style",
+      "price": 100,
+      "description": "this is good ",
+      "category": "dontknow"
+    }
+  ],
+  "users": [
+    {
+      "id": 0,
+      "username": "admin",
+      "password": "admin123"
+    }
+  ]
+}

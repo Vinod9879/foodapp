@@ -1,0 +1,26 @@
+<div class="container mt-5">
+  <div class="row">
+    <div class="col-md-12">
+      <h2 class="text-center mb-4">Food Menu</h2>
+      <div *ngIf="foodItems.length > 0; else noItems">
+        <div class="card-deck">
+          <div class="card mb-4 shadow-sm" *ngFor="let item of foodItems">
+            <div class="card-body">
+              <h5 class="card-title">{{ item.name }}</h5>
+              <p class="card-text">{{ item.description }}</p>
+              <p class="card-text"><small class="text-muted">Category: {{ item.category }}</small></p>
+              <h6 class="card-subtitle mb-2 text-muted">${{ item.price }}</h6>
+              <div *ngIf="isLoggedIn">
+                <a [routerLink]="['/edit-item', item.id]" class="btn btn-warning btn-sm me-2">Edit</a>
+                <button (click)="deleteItem(item.id)" class="btn btn-danger btn-sm">Delete</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <ng-template #noItems>
+        <div class="alert alert-info text-center">No food items available.</div>
+      </ng-template>
+    </div>
+  </div>
+</div>
